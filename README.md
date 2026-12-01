@@ -2,6 +2,7 @@
 
 pikachu
 pichu
+jigglypuff
 rizard
 lucario
 naetle
