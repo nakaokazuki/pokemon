@@ -2,6 +2,8 @@
 
 pikachu
 pichu
+hitokage
+lizard
 rizard
 lucario
 naetle
