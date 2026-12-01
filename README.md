@@ -2,6 +2,7 @@
 
 pikachu
 pichu
+jigglypuff
 hitokage
 lizard
 rizard
