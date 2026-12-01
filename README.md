@@ -1,6 +1,7 @@
 # pokemon
 
 pikachu
+pichu
 rizard
 lucario
 naetle
