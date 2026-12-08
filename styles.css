@@ -64,3 +64,24 @@ h1 {
   background: linear-gradient(180deg, #90e0ef 0%, #48cae4 100%);
   color: #023047;
 }
+
+/* ノーマルタイプ */
+.pokemon--normal {
+  background: linear-gradient(145deg, #faf8f3 0%, #f0ebe3 50%, #e8e2d8 100%);
+  border: 2px solid #9a8c7a;
+  box-shadow: 0 4px 12px rgba(154, 140, 122, 0.18);
+}
+
+.pokemon--normal h2 {
+  color: #5c5348;
+}
+
+.type--normal {
+  background: linear-gradient(180deg, #c7c2a8 0%, #a8a878 100%);
+  color: #3d3d2e;
+}
+
+.type--fairy {
+  background: linear-gradient(180deg, #f8c8dd 0%, #ee99ac 100%);
+  color: #5c2a3a;
+}
