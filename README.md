@@ -7,6 +7,7 @@ lizard
 rizard
 lucario
 naetle
+mew
 naruto
 satoshi
 serena
